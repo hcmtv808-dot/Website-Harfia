@@ -1,0 +1,792 @@
+{
+  "reuse_context": "User requested reuse of their own company assets from the two official websites. All files downloaded directly and unmodified.",
+  "assets": [
+    {
+      "filename": "brand/bangga-buatan-indonesia.png",
+      "label": "Bangga Buatan Indonesia campaign logo for dark backgrounds",
+      "original_filename": "BBI_Resmi_Latar_Gelap(1).png",
+      "width": 1200,
+      "height": 1226,
+      "mode": "RGBA",
+      "inspected": true,
+      "notes": "User-supplied mark, copied unchanged. Original red/white colors, proportions, and transparent clear space preserved. Shown at a restrained size on a dark green field in the shared footer as campaign support."
+    },
+    {
+      "filename": "brand/sni-tanda-resmi.png",
+      "label": "SNI mark accompanying X50 certification preparation information",
+      "original_filename": "SNI_Tanda_Resmi (3).png",
+      "width": 755,
+      "height": 418,
+      "mode": "RGBA",
+      "inspected": true,
+      "notes": "User-supplied mark, copied unchanged with black artwork and transparent padding preserved. Shown only in X50 product details beside explicit preparation status and existing statement that certificate issuance is not confirmed. Not used as a certified badge or a site-wide certification claim."
+    },
+    {
+      "filename": "field/bengkel-tani-transparent.png",
+      "label": "Bengkel Tani van with transparent background",
+      "source_file": "field/bengkel-tani-konsep.jpeg",
+      "width": 1554,
+      "height": 1012,
+      "mode": "RGBA",
+      "inspected": true,
+      "notes": "User requested background removal for the service page. Edited with built-in imagegen, warehouse/floor/shadow removed and genuine alpha preserved. Fine details re-rendered; main Harfia/Bengkel Tani branding retained and the label restored to Layanan Nonstop Untuk Panen Tanpa Henti. Original source retained. A few faint exterior pixels remain after targeted cleanup. Service concept caption and development status unchanged."
+    },
+    {
+      "filename": "people/harfia-belajar-bersama.jpeg",
+      "label": "Harfia team reviewing a booklet beside tractors",
+      "original_filename": "IMG_7966.jpeg",
+      "width": 2048,
+      "height": 1152,
+      "inspected": true,
+      "notes": "User supplied photograph, copied unchanged. Full uncropped image in the Harfia Academy section of /human-capital. Neutral documentary caption; Academy retains its existing in-development status."
+    },
+    {
+      "filename": "logo-company.webp",
+      "label": "Original PT. Harfia Construction Machinery logo",
+      "page_url": "https://harfiaconstructionmachinery.co.id/",
+      "image_url": "https://harfiaconstructionmachinery.co.id/wp-content/uploads/2024/10/LOGO-BARU-HCM-1.webp",
+      "width": 1184,
+      "height": 356,
+      "mode": "RGBA",
+      "inspected": true,
+      "notes": "Unmodified original logo. RGBA; yellow-black 8 and gray lettering."
+    },
+    {
+      "filename": "logo-brand.webp",
+      "label": "Original HARFIA brand logo",
+      "page_url": "https://harfiamachinery.com/",
+      "image_url": "https://harfiamachinery.com/wp-content/uploads/2024/12/harfia-slogan.webp",
+      "width": 800,
+      "height": 279,
+      "mode": "RGBA",
+      "inspected": true,
+      "notes": "Unmodified original logo. White lettering and orange logo; use on dark background."
+    },
+    {
+      "filename": "hero.jpg",
+      "label": "Harfia HTR-855 tractor with Harfia staff",
+      "page_url": "https://harfiamachinery.com/panduan-lengkap-mengoperasikan-traktor-htr-855-dengan-disc-plough-dan-rotary-tiller/",
+      "image_url": "https://harfiamachinery.com/wp-content/uploads/2025/06/dsc01340-2048x1152.jpg",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Recommended high-resolution authentic hero. Source alt describes field use, but inspection shows warehouse forecourt; do not describe as working in field."
+    },
+    {
+      "filename": "hero-background.webp",
+      "label": "Rice close-up, official homepage backdrop",
+      "page_url": "https://harfiamachinery.com/",
+      "image_url": "https://harfiamachinery.com/wp-content/uploads/2024/12/backround-website.webp",
+      "width": 1620,
+      "height": 700,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Original has built-in warm orange tint. CSS source: https://harfiamachinery.com/wp-content/uploads/oxygen/css/14.css?cache=1734544309&ver=1142f0a5a7506816d2419ba57d776e72"
+    },
+    {
+      "filename": "hero-tractor.png",
+      "label": "Row of Harfia tractors in Kalimantan Tengah",
+      "page_url": "https://harfiamachinery.com/harfia-agriculture-dorong-transformasi-pertanian-kalimantan-tengah-lewat-edukasi-mekanisasi-traktor/",
+      "image_url": "https://harfiamachinery.com/wp-content/uploads/2025/07/img_0584-1024x682.png",
+      "width": 1024,
+      "height": 682,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Original photo; event/dealer setting, not a working field."
+    },
+    {
+      "filename": "tractor.png",
+      "label": "HARFIA HTR-855 4WD tractor",
+      "page_url": "https://harfiamachinery.com/produk/htr-855/",
+      "image_url": "https://harfiamachinery.com/wp-content/uploads/2024/03/dji_mimo_20240828_140706_0_1725945694808_photo1-1.png",
+      "width": 1616,
+      "height": 1568,
+      "mode": "RGBA",
+      "inspected": true,
+      "notes": "Actual product photo; warehouse background. Article on operation says 50 HP and 4WD."
+    },
+    {
+      "filename": "crawler.png",
+      "label": "HARFIA XCT-110 Max crawler tractor",
+      "page_url": "https://harfiamachinery.com/produk/harfia-traktor-crawler-xct-110-max/",
+      "image_url": "https://harfiamachinery.com/wp-content/uploads/2025/12/crawler-tractor-with-implement-1-scaled.png",
+      "width": 2560,
+      "height": 1920,
+      "mode": "RGBA",
+      "inspected": true,
+      "notes": "Original transparent cutout; model visible in image."
+    },
+    {
+      "filename": "combine.png",
+      "label": "HARFIA Combine Harvester",
+      "page_url": "https://harfiamachinery.com/produk/combine-harvester/",
+      "image_url": "https://harfiamachinery.com/wp-content/uploads/2025/01/1-1024x1024.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "inspected": true,
+      "notes": "Source heading says 110 MAX; actual machine side in original image says HRC-105 MAX. Prefer generic Combine Harvester card label or disclose source discrepancy. Do not invent specs."
+    },
+    {
+      "filename": "rotavator.jpg",
+      "label": "Implement Rotavator RTR-240 XCT 110 MAX",
+      "page_url": "https://harfiaconstructionmachinery.co.id/spare-parts/implement-rotavator-rtr-240-xct-110-max/",
+      "image_url": "https://harfiaconstructionmachinery.co.id/wp-content/uploads/2026/01/1-4-768x768.jpg",
+      "width": 768,
+      "height": 768,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Real product image within branded square ad."
+    },
+    {
+      "filename": "disc-plough.jpg",
+      "label": "Implement Disc Plough IDP-322",
+      "page_url": "https://harfiaconstructionmachinery.co.id/spare-parts/implement-disc-plough-bajak-piringan-idp-322-traktor-roda-4/",
+      "image_url": "https://harfiaconstructionmachinery.co.id/wp-content/uploads/2026/01/discplough-768x768.jpg",
+      "width": 768,
+      "height": 768,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Real product image within branded square ad."
+    },
+    {
+      "filename": "filter.jpg",
+      "label": "Filter Oli JX0810S Combine Harvester",
+      "page_url": "https://harfiaconstructionmachinery.co.id/spare-parts/filter-oli-jx0810s-combine-harvester/",
+      "image_url": "https://harfiaconstructionmachinery.co.id/wp-content/uploads/2026/01/1-1-768x768.jpg",
+      "width": 768,
+      "height": 768,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Real product image within branded square ad."
+    },
+    {
+      "filename": "belt.jpg",
+      "label": "Vanbelt SC-54 LD Combine Harvester",
+      "page_url": "https://harfiaconstructionmachinery.co.id/spare-parts/vanbelt-sc-54-ld-combine-harvester/",
+      "image_url": "https://harfiaconstructionmachinery.co.id/wp-content/uploads/2026/01/vanbelt-sc-54-ld-768x768.jpg",
+      "width": 768,
+      "height": 768,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Real product image within branded square ad."
+    },
+    {
+      "filename": "blade.jpg",
+      "label": "Knife Guarder / Blade Combine Harvester",
+      "page_url": "https://harfiaconstructionmachinery.co.id/spare-parts/knife-guarder-blade-combine-harvester/",
+      "image_url": "https://harfiaconstructionmachinery.co.id/wp-content/uploads/2026/01/blade-knife-guarder-ecommerce-1-768x768.jpg",
+      "width": 768,
+      "height": 768,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Real product image within branded square ad."
+    },
+    {
+      "filename": "brand-units.webp",
+      "label": "HARFIA product montage: HTR-855 tractor and combine",
+      "page_url": "https://harfiamachinery.com/",
+      "image_url": "https://harfiamachinery.com/wp-content/uploads/2024/12/unit.webp",
+      "width": 922,
+      "height": 578,
+      "mode": "RGBA",
+      "inspected": true,
+      "notes": "Official transparent montage; clean tractor cutout within paired composition."
+    },
+    {
+      "filename": "tractor-field-candidate.jpg",
+      "label": "Harfia HTR-855 beside rice field",
+      "page_url": "https://harfiaconstructionmachinery.co.id/mendorong-swasembada-pangan-oki-distribusikan-133-traktor-harfia/",
+      "image_url": "https://harfiaconstructionmachinery.co.id/wp-content/uploads/2025/05/harfia-traktor-roda-4-di-oki-768x512.jpeg",
+      "width": 768,
+      "height": 512,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Actual field photo. Tractor center-right and open sky left. People are visible."
+    },
+    {
+      "filename": "panen.jpg",
+      "label": "Harfia combine in rice field during official event",
+      "page_url": "https://harfiaconstructionmachinery.co.id/prabowo-uji-combine-harvester-harfia-di-panen-raya-majalengka/",
+      "image_url": "https://harfiaconstructionmachinery.co.id/wp-content/uploads/2025/04/panen.jpg",
+      "width": 750,
+      "height": 500,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Actual field photo, low resolution 750x500. Public figures prominently visible; less suitable for evergreen hero."
+    },
+    {
+      "filename": "tractor-field.jpg",
+      "label": "Harfia HTR-855 beside rice field",
+      "page_url": "https://harfiaconstructionmachinery.co.id/mendorong-swasembada-pangan-oki-distribusikan-133-traktor-harfia/",
+      "image_url": "https://harfiaconstructionmachinery.co.id/wp-content/uploads/2025/05/harfia-traktor-roda-4-di-oki.jpeg",
+      "width": 2560,
+      "height": 1706,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Recommended authentic field hero. Full-resolution original shows HTR-855 on muddy path beside rice field. Tractor positioned on right with open sky/field on left."
+    },
+    {
+      "filename": "logo-brand-v2.png",
+      "label": "HARFIA brand logo with improved tagline contrast",
+      "page_url": "https://harfiamachinery.com/",
+      "image_url": "Derived from public/assets/logo-brand.webp",
+      "width": 800,
+      "height": 279,
+      "mode": "RGBA",
+      "inspected": true,
+      "notes": "Project-local precision edit: DRIVING, THE, and OF changed from dark gray to white; all other logo elements preserved."
+    },
+    {
+      "filename": "prabowo-merauke.jpg",
+      "label": "President Prabowo operating a Harfia combine harvester in Merauke",
+      "page_url": "https://harfiamachinery.com/nasional-kompas-com-prabowo-tinjau-panen-padi-di-merauke-naik-mesin-combine-harvester-bareng-warga/",
+      "image_url": "https://harfiamachinery.com/wp-content/uploads/2025/02/6726e81c11d62.jpg",
+      "width": 1200,
+      "height": 800,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Official Harfia article image. President Prabowo is shown on a Harfia combine harvester in Merauke on 3 November 2024."
+    },
+    {
+      "filename": "prabowo-harfia.jpg",
+      "label": "President Prabowo operating a Harfia combine harvester in Majalengka",
+      "page_url": "https://harfiamachinery.com/prabowo-di-panen-raya-majalengka/",
+      "image_url": "https://harfiamachinery.com/wp-content/uploads/2025/04/project-29-2-1-768x768.jpg",
+      "width": 768,
+      "height": 768,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Official Harfia event image used with a factual caption and source link."
+    },
+    {
+      "filename": "jokowi-harfia.jpeg",
+      "label": "President Jokowi inspecting a pompanization installation using a Tanaka Harfia engine",
+      "page_url": "https://harfiamachinery.com/presiden-jokowi-tinjau-pompanisasi-di-semarang-mesin-tanaka-harfia-dukung-produktivitas-pangan/",
+      "image_url": "https://harfiamachinery.com/wp-content/uploads/2025/02/antisipasi-kekeringan-panjang-presiden-jokowi-tinjau-pompanisasi-di-kabupaten-semarang-scaled-1-768x433.jpeg",
+      "width": 768,
+      "height": 433,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Official Harfia article image used with a factual caption and source link."
+    },
+    {
+      "filename": "shopee/socket.jpg",
+      "label": "HARFIA Socket Combine Harvester",
+      "page_url": "https://shopee.co.id/HARFIA-Socket-Combine-Harvester-Spare-Part-i.1366880042.28486192328",
+      "image_url": "https://down-id.img.susercontent.com/file/id-11134207-7rbk1-m9fp6haze4ml03",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Machinery Express Shopee listing image."
+    },
+    {
+      "filename": "shopee/vanbelt-sc54.jpg",
+      "label": "HARFIA Vanbelt SC-54 LD",
+      "page_url": "https://shopee.co.id/HARFIA-Vanbelt-SC-54-LD-Combine-Harvester-Spare-Part-i.1366880042.25036607685",
+      "image_url": "https://down-id.img.susercontent.com/file/id-11134207-7rbkc-ma5cpxr4z068e5",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Machinery Express Shopee listing image."
+    },
+    {
+      "filename": "shopee/rubber-track.jpg",
+      "label": "HARFIA Rubber Track Crawler 550.90.56",
+      "page_url": "https://shopee.co.id/HARFIA-Rubber-Track-Crawler-550.90.56-Traktor-Crawler-Spare-Part-i.1366880042.48752435223",
+      "image_url": "https://down-id.img.susercontent.com/file/id-11134207-82252-mhq7bfkve1vn02",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Machinery Express Shopee listing image."
+    },
+    {
+      "filename": "shopee/hst-t45c.jpg",
+      "label": "HARFIA HST T45C Combine Harvester",
+      "page_url": "https://shopee.co.id/HARFIA-HST-T45C-Combine-Harvester-Spare-Part-i.1366880042.40952042318",
+      "image_url": "https://down-id.img.susercontent.com/file/id-11134207-7rbke-ma5fktejboa6ea",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Machinery Express Shopee listing image."
+    },
+    {
+      "filename": "shopee/auger-weld.jpg",
+      "label": "HARFIA Auger Weld Impurity Lifting",
+      "page_url": "https://shopee.co.id/HARFIA-Auger-Weld-Imourity-Lifting-220.03.08.04-PB-68-Combine-Harvester-Spare-Part-i.1366880042.26735379335",
+      "image_url": "https://down-id.img.susercontent.com/file/id-11134207-7rbk5-m95lhbhgtpffbc",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Machinery Express Shopee listing image."
+    },
+    {
+      "filename": "shopee/rotary-blade-rtr180.jpg",
+      "label": "HARFIA Pisau Rotary RTR-180",
+      "page_url": "https://shopee.co.id/HARFIA-Pisau-Rotary-Rotary-Blade-Traktor-Spare-Part-i.1366880042.42402696388",
+      "image_url": "https://down-id.img.susercontent.com/file/id-11134207-7rbkd-madvl0bntw8o45",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Machinery Express Shopee listing image."
+    },
+    {
+      "filename": "shopee/bolt-grease.jpg",
+      "label": "HARFIA Bolt Grease Combine Harvester",
+      "page_url": "https://shopee.co.id/HARFIA-Bolt-Grease-Combine-Harvester-Spare-Part-i.1366880042.28278423681",
+      "image_url": "https://down-id.img.susercontent.com/file/id-11134207-7rbk7-m8k1xznwypdua8",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Machinery Express Shopee listing image."
+    },
+    {
+      "filename": "shopee/hose-radiator.jpg",
+      "label": "HARFIA Hose Radiator Hydraulic L",
+      "page_url": "https://shopee.co.id/HARFIA-Hose-Radiator-Hydraulic-L-House-Traktor-Roda-4-Spare-Part-i.1366880042.43251921010",
+      "image_url": "https://down-id.img.susercontent.com/file/id-11134207-7rbk7-ma3oy5uu8mij46",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Machinery Express Shopee listing image."
+    },
+    {
+      "filename": "shopee/chain-conveyor.jpg",
+      "label": "HARFIA Chain of Conveyor",
+      "page_url": "https://shopee.co.id/HARFIA-Chain-Of-Conveyor-Combine-Harvester-Spare-Part-i.1366880042.24192494563",
+      "image_url": "https://down-id.img.susercontent.com/file/id-11134207-7rbkd-m8k1xznxbchu71",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Machinery Express Shopee listing image."
+    },
+    {
+      "filename": "shopee/steering-gear.jpg",
+      "label": "HARFIA Steering Gear with Shaft",
+      "page_url": "https://shopee.co.id/HARFIA-Steering-Gear-With-Shaft-Combine-Harvester-Spare-Part-i.1366880042.28885387731",
+      "image_url": "https://down-id.img.susercontent.com/file/id-11134207-7rbk2-m95mtbmjs6j12a",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "inspected": true,
+      "notes": "Machinery Express Shopee listing image."
+    },
+    {
+      "filename": "indonesia-location-map.svg",
+      "label": "Indonesia location map",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Indonesia_location_map.svg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Indonesia_location_map.svg",
+      "width": 1200,
+      "height": 460,
+      "mode": "SVG",
+      "inspected": true,
+      "notes": "Base map by Uwe Dedering, used with nine interactive Harfia branch markers. Licensed CC BY-SA 3.0; visible attribution included on the site."
+    }
+  ],
+  "user_provided_assets": [
+    {
+      "filename": "harfia-jingle.mp3",
+      "label": "Jingle Harfia",
+      "original_filename": "Jingle HARFIA_12583036.mp3",
+      "duration_seconds": 171.792,
+      "notes": "User-provided MP3 copied unchanged for the website jingle player. Playback stops when a YouTube video starts."
+    },
+    {
+      "filename": "inaproc/harfia-x50-pro.jpeg",
+      "label": "HARFIA X50 PRO listing screenshot",
+      "page_url": "https://katalog.inaproc.id/harfia-construction-machinery/harfia-x50-pro",
+      "notes": "User-provided screenshot; visually inspected. Used as a listing preview with a direct verified INAPROC link."
+    },
+    {
+      "filename": "inaproc/harfia-htr-855-roda-besi.jpeg",
+      "label": "HARFIA HTR-855 + RODA BESI listing screenshot",
+      "page_url": "https://katalog.inaproc.id/harfia-construction-machinery/harfia-htr-855-roda-besi",
+      "notes": "User-provided screenshot; visually inspected. Used as a listing preview with a direct verified INAPROC link."
+    },
+    {
+      "filename": "inaproc/harfia-xct-110-max.jpeg",
+      "label": "HARFIA XCT-110 MAX listing screenshot",
+      "page_url": "https://katalog.inaproc.id/harfia-construction-machinery/harfia-tractor-roda-crawler-xct-110-max",
+      "notes": "User-provided screenshot; visually inspected. Used as a listing preview with a direct verified INAPROC link."
+    },
+    {
+      "filename": "inaproc/harfia-hrc-105.jpeg",
+      "label": "HARFIA HRC-105 listing screenshot",
+      "page_url": "https://katalog.inaproc.id/harfia-construction-machinery/harfia-hrc-105",
+      "notes": "User-provided screenshot; visually inspected. Used as a listing preview with a direct verified INAPROC link."
+    },
+    {
+      "filename": "inaproc/harfia-hrc-110-max.jpeg",
+      "label": "HRC-110 MAX listing screenshot",
+      "page_url": "https://katalog.inaproc.id/harfia-construction-machinery/hrc-110-max",
+      "notes": "User-provided screenshot; visually inspected. Used as a listing preview with a direct verified INAPROC link."
+    },
+    {
+      "filename": "products/x50-pro-right.png",
+      "label": "X50-PRO — right",
+      "original_filename": "X50 Pro Kanan.JPG",
+      "notes": "User-provided photo; background removed with ImageGen. Real alpha transparency. Original tractor and attached implement retained; generative extraction may slightly change edge/lighting details."
+    },
+    {
+      "filename": "products/x50-pro-front.png",
+      "label": "X50-PRO — front",
+      "original_filename": "X50 Pro Depan (1).JPG",
+      "notes": "User-provided photo; background removed with ImageGen. Real alpha transparency. Original tractor and attached implement retained; generative extraction may slightly change edge/lighting details."
+    },
+    {
+      "filename": "products/x50-pro-rear.png",
+      "label": "X50-PRO — rear",
+      "original_filename": "X50 Pro Belakang.JPG",
+      "notes": "User-provided photo; background removed with ImageGen. Real alpha transparency. Original tractor and attached implement retained; generative extraction may slightly change edge/lighting details."
+    },
+    {
+      "filename": "products/hrc-105-left.png",
+      "label": "HRC-105 — left",
+      "original_filename": "HRC-105 Kiri.png",
+      "notes": "User-provided transparent PNG copied unchanged."
+    },
+    {
+      "filename": "products/hrc-105-right.png",
+      "label": "HRC-105 — right",
+      "original_filename": "HRC-105 Kanan.png",
+      "notes": "User-provided transparent PNG copied unchanged."
+    },
+    {
+      "filename": "products/hrc-105-rear.png",
+      "label": "HRC-105 — rear",
+      "original_filename": "HRC-105 Belakang.png",
+      "notes": "User-provided transparent PNG copied unchanged."
+    },
+    {
+      "filename": "products/xct-105-front.png",
+      "label": "XCT-105 — front",
+      "original_filename": "XCT 105 Depan.jpg",
+      "notes": "User-provided photo; background removed with ImageGen. Refined transparent extraction with complete unit. Slightly brighter orange/edge variation remains."
+    },
+    {
+      "filename": "products/xct-105-left.png",
+      "label": "XCT-105 — left",
+      "original_filename": "XCT 105 Kiri.jpg",
+      "notes": "User-provided photo; background removed with ImageGen. Refined transparent extraction with complete unit. Slightly brighter orange/edge variation remains."
+    },
+    {
+      "filename": "news/harfia-liputan6-award-2025-v2.jpeg",
+      "label": "Harfia Anugerah Inspiratif Liputan6 2025 award ceremony",
+      "original_filename": "cc3a2b1a-a01c-4336-b79d-c3d4bc504aff.jpeg",
+      "width": 657,
+      "height": 900,
+      "notes": "Replacement award photograph supplied by the user, copied unchanged and displayed uncropped. Replaces the previous ceremony photo. IMG_7953.jpeg remains a caption-only reference, intentionally excluded from published assets."
+    },
+    {
+      "filename": "field/panen-harfia.jpeg",
+      "original_filename": "7f2b8346-ab5e-4c03-bf01-1cbd63a01ec5.jpeg",
+      "notes": "Owner supplied; copied unchanged. Opening homepage slide; combine harvesters in rice fields"
+    },
+    {
+      "filename": "field/generasi-petani.jpeg",
+      "original_filename": "10679cb9-6070-4501-a29e-3bb792ac0f58.jpeg",
+      "notes": "Owner supplied; copied unchanged. Family farming visual in existing video section"
+    },
+    {
+      "filename": "field/bersama-petani.jpeg",
+      "original_filename": "8bab9862-a313-4c8c-8f0d-52e0a65d6d15.jpeg",
+      "notes": "Owner supplied; copied unchanged. About Harfia; group and tractor shown uncropped"
+    },
+    {
+      "filename": "field/armada-traktor.jpeg",
+      "original_filename": "5fef19b6-b2a2-461a-9d29-782036251641.jpeg",
+      "notes": "Owner supplied; copied unchanged. Solusi Lahan; existing HTR855 tractors, not labelled as current X50"
+    },
+    {
+      "filename": "field/bengkel-tani-konsep.jpeg",
+      "original_filename": "933f75fe-4193-4a60-87bb-00293443cf1e.jpeg",
+      "notes": "Owner supplied; copied unchanged. Care 360; clearly labelled visual concept with coverage/hours pending regional readiness"
+    },
+    {
+      "filename": "field/pendampingan-petani.jpeg",
+      "original_filename": "a9f8a8a3-f6db-4156-b253-003377891c7e.jpeg",
+      "notes": "Owner supplied; copied unchanged. CSR supporting field visual; no participant or outcome claim"
+    },
+    {
+      "filename": "homepage/panen-combine.jpeg",
+      "original_filename": "6d068e8d-36ac-4003-85a1-2f1798663455.jpeg",
+      "label": "Combine harvester Harfia di sawah",
+      "width": 1000,
+      "height": 666,
+      "inspected": true,
+      "notes": "User-provided photo, copied unchanged. Homepage slideshow position 1, 5-second interval. Complete image displayed with contain fitting and blurred background fill."
+    },
+    {
+      "filename": "homepage/pameran-mesin.jpeg",
+      "original_filename": "1eb065ad-7baf-418b-895a-3a1f21088224.jpeg",
+      "label": "Pengunjung melihat mesin pertanian Harfia",
+      "width": 1448,
+      "height": 1086,
+      "inspected": true,
+      "notes": "User-provided photo, copied unchanged. Homepage slideshow position 2, 5-second interval. Complete image displayed with contain fitting and blurred background fill."
+    },
+    {
+      "filename": "homepage/traktor-sawah.jpeg",
+      "original_filename": "9f305af1-467e-4d52-9fb7-c6489690fd75 (1).jpeg",
+      "label": "Traktor Harfia bekerja di sawah, dilihat dari atas",
+      "width": 1600,
+      "height": 885,
+      "inspected": true,
+      "notes": "User-provided photo, copied unchanged. Homepage slideshow position 3, 5-second interval. Complete image displayed with contain fitting and blurred background fill."
+    },
+    {
+      "filename": "homepage/combine-863ce130.jpeg",
+      "original_filename": "863ce130-33dd-4a23-abb5-4b410b48193c.jpeg",
+      "label": "Combine harvester Harfia di sawah dengan operator dan pendamping",
+      "width": 1431,
+      "height": 792,
+      "inspected": true,
+      "notes": "Latest user-supplied replacement homepage photo 1, copied unchanged. Integrated title layout, contain fitting, and 5-second slideshow retained."
+    },
+    {
+      "filename": "homepage/pameran-1eb065ad.jpeg",
+      "original_filename": "1eb065ad-7baf-418b-895a-3a1f21088224 (1).jpeg",
+      "label": "Pengunjung melihat mesin pertanian Harfia di area pameran",
+      "width": 1448,
+      "height": 1086,
+      "inspected": true,
+      "notes": "Latest user-supplied homepage photo 2, copied unchanged from the upload with a space before (1). Integrated title layout and contain fitting retained; slideshow now6seconds."
+    },
+    {
+      "filename": "homepage/crawler-d04ddc65.jpeg",
+      "original_filename": "d04ddc65-9273-4698-83d2-fc497bd47152(1).jpeg",
+      "label": "Traktor crawler Harfia mengolah lahan sawah berair",
+      "width": 1600,
+      "height": 794,
+      "inspected": true,
+      "notes": "Latest user-supplied replacement homepage photo 3, copied unchanged. Integrated title layout, contain fitting, and 5-second slideshow retained."
+    },
+    {
+      "filename": "homepage/combine-863ce130-v2.jpeg",
+      "original_filename": "863ce130-33dd-4a23-abb5-4b410b48193c (1).jpeg",
+      "label": "Combine harvester Harfia di sawah dengan operator dan pendamping",
+      "width": 1095,
+      "height": 790,
+      "inspected": true,
+      "notes": "Latest user-supplied homepage photo 1, copied unchanged from the upload with a space before (1). Integrated title layout and contain fitting retained; slideshow now6seconds."
+    },
+    {
+      "filename": "homepage/panen-7f2b8346-v2.jpeg",
+      "original_filename": "7f2b8346-ab5e-4c03-bf01-1cbd63a01ec5 (1).jpeg",
+      "label": "Sejumlah combine harvester Harfia bekerja di hamparan sawah",
+      "width": 1114,
+      "height": 878,
+      "inspected": true,
+      "notes": "Latest user-supplied homepage photo 3, copied unchanged from the upload with a space before (1). Integrated title layout and contain fitting retained; slideshow now6seconds."
+    },
+    {
+      "filename": "homepage/crawler-d04ddc65-v2.jpeg",
+      "original_filename": "d04ddc65-9273-4698-83d2-fc497bd47152 (1).jpeg",
+      "label": "Traktor crawler Harfia mengolah lahan sawah berair",
+      "width": 960,
+      "height": 794,
+      "inspected": true,
+      "notes": "Latest user-supplied homepage photo 4, copied unchanged from the upload with a space before (1). Integrated title layout and contain fitting retained; slideshow now6seconds."
+    }
+  ],
+  "excluded_assets": [
+    {
+      "filename": "field-quality.webp",
+      "source_url": "https://harfiamachinery.com/wp-content/uploads/2024/03/mesin-pertanian-berkualitas-dari-distributor-terpercaya.webp",
+      "reason": "Looks synthetic/editorial and unbranded; not suitable for factual Harfia equipment portrayal."
+    },
+    {
+      "filename": "hero-candidate.jpg",
+      "reason": "Speaker at podium, weak fit for evergreen agriculture hero."
+    },
+    {
+      "filename": "brand2.png",
+      "reason": "Actually a TANAKA engine product photo despite generic source filename; not a logo."
+    }
+  ],
+  "youtube": {
+    "channel_url": "https://www.youtube.com/@harfiacontructionmachinery",
+    "channel_id": "UC4GQu5XN9LaMOV_Zo-4vlKQ",
+    "verified_via": [
+      "https://harfiaconstructionmachinery.co.id/",
+      "https://linktr.ee/harfiaconstructionmachinery"
+    ],
+    "videos": [
+      {
+        "id": "zUdw1_mggOA",
+        "title": "HRC-110 Max: Panen Cepat, Hasil Maksimal | Combine Harvester 110 HP dari Harfia",
+        "thumbnail": "https://i.ytimg.com/vi/zUdw1_mggOA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCoDw5VA1QaK_oUpKnEX7kRz_9KWw"
+      },
+      {
+        "id": "bj25h-T0_z0",
+        "title": "XCT-110 Max: Traktor Crawler 110 HP Tangguh di Medan Berat | Solusi Modern untuk Lahan Sulit",
+        "thumbnail": "https://i.ytimg.com/vi/bj25h-T0_z0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC2vOjPkAJhfyR-SRR_W28sfOtVaw"
+      },
+      {
+        "id": "VlPGo3iphG0",
+        "title": "HTR-855: Kekuatan dan Presisi di Setiap Lahan | Traktor 50 HP Harfia",
+        "thumbnail": "https://i.ytimg.com/vi/VlPGo3iphG0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC2JIDyFQKZpcKqwP9YBAQL_8z7rw"
+      },
+      {
+        "id": "wANNXTOZ4TI",
+        "title": "Panduan Lengkap Mengoperasikan Traktor HTR-855 Menggunakan Implement Disc Plough & Rotary Tiller",
+        "thumbnail": "https://i.ytimg.com/vi/wANNXTOZ4TI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAJLaWXDBG8UypUvQ5ZRv0xpSGCRA"
+      }
+    ]
+  },
+  "catalog_update_2026_09_23": {
+    "unit_facts": "Owner supplied four models, powers, X50/X50 Pro engine brands and colors. Other provisional specs are visibly marked Asumsi awal, not asserted as official.",
+    "inaproc_verified": [
+      "https://katalog.inaproc.id/harfia-construction-machinery/harfia-x50",
+      "https://katalog.inaproc.id/harfia-construction-machinery/harfia-x50-pro",
+      "https://katalog.inaproc.id/harfia-construction-machinery/harfia-hrc-105"
+    ],
+    "inaproc_verification": "Live browser inspection of seller catalogue and matching product titles/types. X50 Pro catalogue states 49.3HP; visible purchase note preserves that distinction. HRC105 new variant must be confirmed.",
+    "xct105_destination": "https://katalog.inaproc.id/harfia-construction-machinery",
+    "xct105_note": "Seller fallback explicitly labelled: exact XCT105 listing absent from the 8-item seller catalogue. XCT110 was not substituted.",
+    "excluded_user_uploads": [
+      "XT 1000 Kiri.jpg",
+      "XT 1000 Belakang.jpg"
+    ],
+    "excluded_reason": "Different model, outside the four units requested."
+  },
+  "award_news_2025": {
+    "event_date": "2025-10-16",
+    "article_published": "2025-10-19",
+    "url": "https://www.liputan6.com/bisnis/read/6189470/pt-harfia-construction-machinery-raih-anugerah-inspiratif-liputan6-2025-atas-dukungan-untuk-swasembada-pangan-nasional",
+    "category_source": "https://www.liputan6.com/regional/read/6189301/anugerah-liputan6-2025-pt-harfia-construction-machinery-sabet-anugerah-inspiratif-kategori-swasembada-pangan",
+    "notes": "Verified against official articles and user caption. Regional lead has inconsistent 19 October date; both article bodies confirm ceremony on 16 October."
+  },
+  "branch_directory_update": {
+    "source": "User supplied 8. LIST CABANG HARFIA.xlsx, sheet DATA HARGA SEWA RUKO, numbered rows 1–17 (worksheet rows 10–23 and 25–27).",
+    "branch_count": 17,
+    "province_count": 11,
+    "fields": "Names, provinces, addresses, and supplied public branch phone only. Rental and financial columns are not published.",
+    "normalization": "Names distinguish the two Makassar offices by Ratulangi/Bandang. Source Aceh row is grouped under Sumatera Utara; displayed province corrected to Aceh based on its Pidie Jaya address. Other address wording retained with punctuation/spacing normalized.",
+    "map": "Regional positions, not verified branch coordinates. Equirectangular bounds: N6.5 S-11.5 W94.5 E141.5. Numbered callouts linked to regional anchor dots to prevent overlaps.",
+    "projection_source": "https://commons.wikimedia.org/wiki/File:Indonesia_location_map.svg",
+    "area_position_sources": [
+      "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/69894363",
+      "https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=40303011",
+      "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/40312478",
+      "https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=40301386",
+      "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/69953661",
+      "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/10609326",
+      "https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=10113293",
+      "https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=10214174",
+      "https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/231FEAA7-7D4F-4F73-AB09-38DFE871CBE5",
+      "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/70043092",
+      "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/30203434",
+      "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/60300728",
+      "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20504086",
+      "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20309575",
+      "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/20603249",
+      "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/69872082"
+    ],
+    "maps_links": "Google Maps search URLs contain the owner-supplied branch address; no place IDs or exact premises pins were invented."
+  },
+  "public_brand_content": {
+    "source_documents": [
+      "HCM_01_Arah_Strategis_Visi_Misi_v0.5(2).docx",
+      "HCM_Konsep_CSR_Harfia_Sahabat_Petani_v1.0 (1).docx"
+    ],
+    "source_date": "2026-09-23",
+    "selection": "Public-facing purpose, vision, condensed missions and four values from Section 2; CSR overview and four proposed activities from Sections 1 and 3. Program shown as in development, with needs assessment before locations and schedules are set. Source documents themselves are not published."
+  },
+  "public_care_content": {
+    "source_document": "HCM_Program_Layanan_Purnajual_dan_CRM_Harfia_Care_360_v1.0(2).docx",
+    "source_date": "2026-09-23",
+    "selection": "Customer-facing benefits, Connect/Service/Protect/Fleet overview, service-versus-warranty distinction, preparation for support requests, seasonal support and ReCare. Source remains a leadership discussion draft; programs are visibly marked in development. No pilot SLA, 24/7 promises, sample pricing, internal economics or customer records are published. Source document is not published."
+  },
+  "homepage_slideshow": {
+    "interval_ms": 6000,
+    "ordered_assets": [
+      "homepage/combine-863ce130-v2.jpeg",
+      "homepage/pameran-1eb065ad.jpeg",
+      "homepage/panen-7f2b8346-v2.jpeg",
+      "homepage/crawler-d04ddc65-v2.jpeg"
+    ],
+    "notes": "Four latest uploaded photos: 863ce130 first,1eb065ad second,7f2b8346 third,d04ddc65 fourth. Original upload pixels preserved, with6seconds between slide changes.",
+    "layout": "Unified hero: title, body copy, calls to action and slideshow share one composition. Four current images, contain fitting,6-second interval."
+  },
+  "public_stakeholder_programs": {
+    "sustainability": {
+      "source_file": "HCM_Strategi_Sustainability_dan_Rencana_Implementasi_v1.0 (1).docx",
+      "route": "/sustainability",
+      "status": "Program dalam pengembangan",
+      "selected_content": [
+        "Five development priorities",
+        "Safety, quality, integrity and honest reporting",
+        "Planned measurement with baseline and evidence",
+        "Links to Care360, CSR and people development"
+      ],
+      "excluded": [
+        "Internal targets, budgets and pilot counts",
+        "Unverified impact, emissions, environmental and certification claims",
+        "Competitor statistics and internal allocation details"
+      ]
+    },
+    "human_capital": {
+      "source_file": "HCM_Strategi_Human_Capital_dan_Harfia_Academy_v1.0.docx",
+      "route": "/human-capital",
+      "status": "Harfia Academy dalam pengembangan",
+      "selected_content": [
+        "Insan Harfia and safe, respectful workplace commitments",
+        "Competence, contribution and career development direction",
+        "Planned Academy tracks, mentoring, practice and assessment",
+        "Education partnership discussion via existing consultation"
+      ],
+      "excluded": [
+        "Individual employee data, payroll, grades and internal staffing gaps",
+        "Pilot quotas, internal rollout dates and budget",
+        "Unverified vacancies, employee benefits, qualifications and existing school partnerships"
+      ]
+    },
+    "notes": "Public summary only. Source DOCX files are not served. No impact counters, applications, new backend forms or unverified achievements. Original homepage slideshow preserved."
+  },
+  "care_360_brand_update": {
+    "logo": {
+      "filename": "brand/harfia-care-360.png",
+      "source_file": "ChatGPT Image Sep 24, 2026, 12_17_54 AM.png",
+      "source": "User-provided transparent PNG; used unchanged",
+      "placements": [
+        "Homepage Harfia Care 360 summary",
+        "Service page Harfia Care 360 heading"
+      ],
+      "presentation": "Homepage white panel removed. Original transparent PNG retained; a homepage-only SVG color filter renders gray/black lettering white while preserving the original red 360 and source alpha. Service page retains black/red original."
+    },
+    "vehicle": {
+      "filename": "field/bengkel-tani-konsep.jpeg",
+      "source_file": "933f75fe-4193-4a60-87bb-00293443cf1e(2).jpeg",
+      "source": "User-provided image; used unchanged",
+      "placements": [
+        "Service page only"
+      ],
+      "note": "Homepage logo and CTA link to /servis#care-360; vehicle is a concept visual with existing availability caption preserved."
+    }
+  },
+  "main_brand_logo_update": {
+    "filename": "brand/harfia-slogan-dark.png",
+    "source_file": "HARFIA SLOGAN.png",
+    "source": "User-supplied main brand logo edited with built-in imagegen to apply requested slogan colors",
+    "placements": [
+      "Shared website header on all routes"
+    ],
+    "presentation": "Dark gray backing throughout logo and slogan. DRIVING THE and OF white; FUTURE and FARMING orange. Separate corporate footer and Harfia Care 360 logos retained."
+  },
+  "jingle_playback_update": {
+    "source": "Existing unchanged user MP3 /assets/harfia-jingle.mp3",
+    "behavior": "Immediate audible play attempt on homepage; preload auto; retry directly on trusted click, pointer/touch release or Enter/Space; preserve retry after interrupted play; respect intentional pause and YouTube priority. Audio controls and video targets are excluded from automatic gesture retries to avoid toggle races.",
+    "browser_limit": "Audible autoplay requires browser permission/engagement; blocked state clearly offers a tap to enable sound. No guarantee or bypass of browser autoplay policies."
+  }
+}

@@ -1,0 +1,4 @@
+# Harfia website source snapshot (Sites v48)
+Source: Harfia Machinery — Agriculture & Plantation. Source commit: `5b091007d1f95b429ca286566f42fe36d33b9534`.
+This repository imports the tracked source and media from that commit. To recover the original MOV file (22,472,164 bytes), run **`node scripts/restore-x50-video.mjs`** from the repository root before development or building. The GitHub connector could not transmit this single large blob in one request, so the six numbered parts in `source-assets/x50-inspection/` preserve its exact bytes. The script validates every part and the reconstructed file against the original Git blob hash. The WebM version is already present at its original path.
+No live customer database, runtime secrets, or deployment credentials are included. This is a source snapshot, not an automatic connection to the Sites hosting pipeline. See README.md for application setup.

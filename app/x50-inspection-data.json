@@ -1,0 +1,171 @@
+{
+  "side": {
+    "id": "right-side",
+    "alt": "Foto asli Harfia X50 dari sisi kanan",
+    "width": 2600,
+    "height": 1463
+  },
+  "parts": [
+    {
+      "id": "dashboard",
+      "title": "Dasbor",
+      "action": "Dasbor",
+      "description": "Foto asli panel indikator bahan bakar, putaran mesin, jam operasi, dan suhu pendingin.",
+      "photos": [
+        {
+          "id": "dashboard-0",
+          "alt": "Foto asli panel indikator Harfia X50",
+          "width": 2048,
+          "height": 1152
+        }
+      ]
+    },
+    {
+      "id": "seat",
+      "title": "Kursi operator",
+      "action": "Kursi",
+      "description": "Foto asli kursi operator dan sabuk pengaman.",
+      "pin": {
+        "x": 36.2,
+        "y": 37.6,
+        "label": "Lihat kursi operator"
+      },
+      "photos": [
+        {
+          "id": "seat-0",
+          "transparent": true,
+          "alt": "Foto asli kursi dan sabuk pengaman Harfia X50",
+          "width": 2048,
+          "height": 1152
+        }
+      ]
+    },
+    {
+      "id": "hood",
+      "title": "Kap mesin terangkat",
+      "action": "Buka kap",
+      "description": "Foto asli X50 dengan kap terangkat. Unit pada foto memakai rotary oranye.",
+      "pin": {
+        "x": 72.2,
+        "y": 47.3,
+        "label": "Buka kap mesin"
+      },
+      "related": "engine",
+      "relatedLabel": "Lihat mesin",
+      "photos": [
+        {
+          "id": "hood-0",
+          "transparent": true,
+          "alt": "Foto asli X50 dengan kap terangkat dan rotary oranye",
+          "width": 2600,
+          "height": 1733
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "title": "Mesin",
+      "action": "Lihat mesin",
+      "description": "Unit uji: diesel Zhejiang Xinchai A498BT-6A.",
+      "source": "Laporan uji X50, hlm. 3",
+      "pin": {
+        "x": 55.4,
+        "y": 57.6,
+        "label": "Lihat foto mesin"
+      },
+      "photos": [
+        {
+          "id": "engine-0",
+          "transparent": true,
+          "alt": "Foto asli ruang mesin X50 dengan kap terangkat",
+          "width": 2048,
+          "height": 1152
+        }
+      ]
+    },
+    {
+      "id": "transmission",
+      "title": "Rumah transmisi",
+      "action": "Rumah transmisi",
+      "description": "Foto asli bagian luar rumah kopling dan transmisi.",
+      "photos": [
+        {
+          "id": "transmission-0",
+          "transparent": true,
+          "alt": "Foto asli bagian luar rumah kopling dan transmisi X50",
+          "width": 2600,
+          "height": 1463
+        }
+      ]
+    },
+    {
+      "id": "front-tire",
+      "title": "Ban depan",
+      "action": "Ban depan",
+      "description": "Foto asli ban dan pelek depan X50.",
+      "pin": {
+        "x": 71.3,
+        "y": 80.7,
+        "label": "Lihat ban depan"
+      },
+      "photos": [
+        {
+          "id": "front-tire-0",
+          "transparent": true,
+          "alt": "Foto asli ban depan Harfia X50",
+          "width": 2600,
+          "height": 1463
+        }
+      ]
+    },
+    {
+      "id": "rear-tire",
+      "title": "Ban belakang",
+      "action": "Ban belakang",
+      "description": "Foto asli ban dan pelek belakang X50.",
+      "pin": {
+        "x": 32.4,
+        "y": 70.5,
+        "label": "Lihat ban belakang"
+      },
+      "photos": [
+        {
+          "id": "rear-tire-0",
+          "transparent": true,
+          "alt": "Foto asli ban belakang Harfia X50",
+          "width": 2600,
+          "height": 1463
+        }
+      ]
+    },
+    {
+      "id": "fuel-tank",
+      "title": "Tangki solar belakang",
+      "action": "Tangki solar belakang",
+      "description": "Tutup pengisian di belakang kursi.",
+      "photos": [
+        {
+          "id": "fuel-tank-0",
+          "transparent": true,
+          "alt": "Foto asli tangki solar dan tutup pengisian di belakang kursi X50",
+          "width": 2600,
+          "height": 1733
+        }
+      ]
+    },
+    {
+      "id": "right-pedal",
+      "title": "Pedal kanan",
+      "action": "Pedal kanan",
+      "description": "Pedal oranye di sisi kanan pijakan operator. Fungsi pedal pada foto belum dikonfirmasi.",
+      "photos": [
+        {
+          "id": "right-pedal-0",
+          "alt": "Foto asli pedal oranye di sisi kanan pijakan operator X50",
+          "width": 2600,
+          "height": 1733
+        }
+      ]
+    }
+  ]
+}
