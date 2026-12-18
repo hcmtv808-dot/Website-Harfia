@@ -1,4 +1,5 @@
 {
+  "extends": "astro/tsconfigs/strict",
   "compilerOptions": {
     "target": "ES2017",
     "lib": [
@@ -17,31 +18,26 @@
     "isolatedModules": true,
     "jsx": "react-jsx",
     "incremental": true,
-    "plugins": [
-      {
-        "name": "next"
-      }
-    ],
     "paths": {
       "@/*": [
         "./*"
       ]
     },
     "types": [
-      "node",
-      "@cloudflare/workers-types"
+      "node"
     ]
   },
   "include": [
-    "next-env.d.ts",
-    "**/*.ts",
-    "**/*.tsx",
-    ".next/types/**/*.ts",
-    ".next/dev/types/**/*.ts",
-    "**/*.mts"
+    ".astro/types.d.ts",
+    "src/**/*",
+    "app/*.ts",
+    "app/*.tsx",
+    "components/**/*",
+    "hooks/**/*",
+    "lib/**/*"
   ],
   "exclude": [
     "node_modules",
-    "examples"
+    "dist"
   ]
 }

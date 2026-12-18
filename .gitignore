@@ -44,3 +44,6 @@ next-env.d.ts
 /.codex/
 /outputs/
 /work/
+/.astro/
+/public/assets/products/x50-inspection/orbit-alpha.mov
+/tsconfig.tsbuildinfo

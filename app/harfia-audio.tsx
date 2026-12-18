@@ -10,7 +10,6 @@ import {
   type ReactNode,
 } from "react";
 import { Music2, Pause, Play } from "lucide-react";
-import { usePathname } from "next/navigation";
 
 type AudioCoordination = {
   stopJingleForVideo: () => void;
@@ -25,8 +24,7 @@ export function useHarfiaAudio() {
   return context;
 }
 
-export default function HarfiaAudioProvider({ children }: { children: ReactNode }) {
-  const pathname = usePathname();
+export default function HarfiaAudioProvider({ children, isHome }: { children: ReactNode; isHome: boolean }) {
   const audioRef = useRef<HTMLAudioElement>(null);
   const videoPauseRef = useRef<(() => void) | null>(null);
   const playRequestRef = useRef(0);
@@ -64,7 +62,7 @@ export default function HarfiaAudioProvider({ children }: { children: ReactNode 
   }, []);
 
   useEffect(() => {
-    if (pathname !== "/" || intentionallyStoppedRef.current) return;
+    if (!isHome || intentionallyStoppedRef.current) return;
     const audio = audioRef.current;
     if (!audio || !audio.paused) return;
     let disposed = false;
@@ -138,7 +136,7 @@ export default function HarfiaAudioProvider({ children }: { children: ReactNode 
       document.removeEventListener("pointerup", onFirstInteraction);
       audio.removeEventListener("canplay", tryHomeAutoplay);
     };
-  }, [pathname]);
+  }, [isHome]);
 
   useEffect(() => {
     function onYouTubeLink(event: MouseEvent) {
@@ -194,7 +192,7 @@ export default function HarfiaAudioProvider({ children }: { children: ReactNode 
       <audio
         ref={audioRef}
         src="/assets/harfia-jingle.mp3"
-        preload={pathname === "/" ? "auto" : "none"}
+        preload={isHome ? "auto" : "none"}
         loop
         onPlaying={() => {
           if (audioRef.current?.paused) return;

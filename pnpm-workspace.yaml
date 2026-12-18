@@ -1,4 +1,6 @@
-# Copied Sites are standalone projects and cannot inherit the monorepo policy.
+packages:
+  - .
+# Retain the dependency age and lifecycle-script safety policies.
 minimumReleaseAge: 10080
 minimumReleaseAgeIgnoreMissingTime: false
 trustLockfile: false
@@ -6,9 +8,9 @@ strictDepBuilds: true
 allowBuilds:
   esbuild: true
   fsevents: true
+  oxc-transform-react: set this to true or false
   sharp: true
   unrs-resolver: true
-  workerd: true
 storeDir: ${SITES_PNPM_SHARED_STORE:-.sites-runtime/pnpm-store}
 cacheDir: ${SITES_PNPM_SHARED_STORE:-.sites-runtime/pnpm-store}/policy-cache
 enableGlobalVirtualStore: false
@@ -17,5 +19,3 @@ packageImportMethod: clone-or-copy
 # The explicit installer owns dependency setup, including restored workspaces.
 verifyDepsBeforeRun: false
 optimisticRepeatInstall: false
-overrides:
-  miniflare>sharp: 0.35.4

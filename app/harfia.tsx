@@ -62,7 +62,7 @@ import HarfiaCare, { HarfiaCareSummary } from "./harfia-care";
 import { products } from "./product-data";
 import { branches, branchProvinceCount } from "./branch-data";
 
-type View = "home" | "products" | "parts" | "service" | "sustainability" | "human-capital";
+export type View = "home" | "products" | "parts" | "service" | "sustainability" | "human-capital";
 const parts = [
   {
     id: "jx0810s",
@@ -352,6 +352,9 @@ function Ready({
   );
 }
 function ServiceForm() {
+  // Do not bake a date into static HTML; the live form uses the visitor's current date.
+  const [minDate, setMinDate] = useState<string>();
+  useEffect(() => { setMinDate(dateLocal()); }, []);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
   const [consent, setConsent] = useState(false);
@@ -462,7 +465,7 @@ function ServiceForm() {
               name="date"
               required
               type="date"
-              min={dateLocal()}
+              min={minDate}
               className="span-2"
             />
             <label className="field span-2">

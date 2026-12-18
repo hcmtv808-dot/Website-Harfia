@@ -1,0 +1,21 @@
+---
+import HarfiaApp from '../components/HarfiaApp';
+import type { View } from '../../app/harfia';
+import '../../app/globals.css';
+
+interface Props { view: View; title?: string; description?: string }
+const { view, title = 'Harfia Machinery | Pertanian & Perkebunan Indonesia', description = 'Harfia, merek Indonesia untuk mekanisasi pertanian dan perkebunan yang andal dan ekonomis. Kenali mesin, dukungan purnajual, visi-misi, dan Harfia Sahabat Petani.' } = Astro.props;
+---
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <HarfiaApp view={view} client:load />
+  </body>
+</html>
