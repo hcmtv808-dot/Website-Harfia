@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState, type CSSProperties, type FormEvent } from "react";
+import { HarfiaJingleButton } from "./harfia-audio";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -774,6 +775,7 @@ export default function Harfia({ view = "home" }: { view?: View }) {
             {nav}
           </nav>
           <div className="nav-actions">
+            <HarfiaJingleButton />
             <button
               className="icon-button"
               onClick={() => setCartOpen(true)}
@@ -837,6 +839,7 @@ export default function Harfia({ view = "home" }: { view?: View }) {
                 ))}
               </div>
               <div className="wrap">
+                <div className="hero-main">
                 <p className="eyebrow">Mekanisasi pertanian & perkebunan</p>
                 <h1>
                   Dari tanah Indonesia.
@@ -861,6 +864,8 @@ export default function Harfia({ view = "home" }: { view?: View }) {
                   </button>
                 </div>
                 <a className="x50-hero-link" href="/produk?x50=putar">Lihat X50 360°</a>
+                </div>
+                <div className="hero-slide-meta">
                 <p className="hero-photo-credit">
                   <span>{heroSlides[heroSlide].location}</span>
                   {heroSlides[heroSlide].caption}
@@ -886,6 +891,7 @@ export default function Harfia({ view = "home" }: { view?: View }) {
                 >
                   {heroPaused ? <Play size={16} /> : <Pause size={16} />}
                 </button>
+                </div>
                 </div>
                 <div className="hero-foot">
                   <p>

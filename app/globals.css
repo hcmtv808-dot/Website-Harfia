@@ -1067,61 +1067,28 @@ svg {
   border: 2px solid #fff;
 }
 .jingle-player {
-  position: fixed;
-  left: 24px;
-  bottom: max(24px, env(safe-area-inset-bottom));
-  z-index: 25;
-  width: 252px;
-  max-width: calc(100vw - 110px);
+  flex: 0 0 auto;
   color: #fff;
 }
 .jingle-player button {
-  width: 100%;
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
-  padding: 12px 15px 12px 12px;
+  justify-content: center;
+  gap: 3px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 6px;
   border: 1px solid #ffffff38;
-  border-radius: 12px;
-  background: #202d25;
-  box-shadow: 0 5px 22px #14271933;
-  text-align: left;
-  color: #fff;
-  min-height: 64px;
+  border-radius: 6px;
+  background: transparent;
+  color: #f3b17c;
 }
 .jingle-player button:hover {
   background: #2e4033;
 }
-.jingle-symbol {
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  flex: 0 0 auto;
-  border-radius: 50%;
-  background: #ffffff13;
-  color: #f3b17c;
-}
-.jingle-player .is-playing .jingle-symbol {
+.jingle-player button.is-playing {
   background: #d96108;
   color: #fff;
-}
-.jingle-label {
-  flex: 1;
-  min-width: 0;
-}
-.jingle-label strong {
-  display: block;
-  font-size: 14px;
-  line-height: 1.4;
-  font-weight: 650;
-}
-.jingle-label small {
-  display: block;
-  margin-top: 2px;
-  font-size: 12px;
-  line-height: 1.4;
-  color: #d2dbce;
 }
 .youtube-player,
 .youtube-player-frame {
@@ -1146,16 +1113,6 @@ svg {
   color: #ffb780;
   text-decoration: underline;
   text-underline-offset: 4px;
-}
-@media (max-width: 600px) {
-  .jingle-player {
-    left: 14px;
-    bottom: max(18px, env(safe-area-inset-bottom));
-  }
-  .jingle-player button {
-    gap: 9px;
-    padding: 10px;
-  }
 }
 .page-heading {
   background: #f2f4ef;
@@ -2729,7 +2686,7 @@ svg {
 
 .hero-presidential {
   background: #13261b;
-  height: 650px;
+  height: auto;
 }
 .hero-slides {
   position: absolute;
@@ -2792,20 +2749,42 @@ svg {
     linear-gradient(0deg, #0c1c13d9, transparent 32%);
 }
 .hero-presidential .wrap {
-  padding-top: 84px;
+  height: auto;
+  min-height: clamp(590px, 70svh, 740px);
+  display: grid;
+  grid-template-rows: minmax(min-content, 1fr) auto auto;
+  row-gap: 24px;
+  padding-block: clamp(36px, 5vh, 72px) 26px;
+}
+.hero-main {
+  width: min(59%, 690px);
+  align-self: center;
+  min-width: 0;
 }
 .hero-presidential h1 {
-  max-width: 540px;
-  font-size: clamp(42px, 4.25vw, 61px);
+  max-width: 100%;
+  font-size: clamp(38px, 3.9vw, 60px);
+  margin: 20px 0;
+  text-wrap: balance;
 }
 .hero-presidential .hero-copy {
-  max-width: 415px;
+  max-width: 480px;
+}
+.hero-presidential .hero-actions {
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+.hero-slide-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
 }
 .hero-photo-credit {
-  position: absolute;
-  left: 0;
-  bottom: 76px;
-  width: 440px;
+  position: static;
+  max-width: min(75%, 520px);
+  min-height: 3.7em;
+  margin: 0;
   color: #fff;
   font-size: 14px;
   line-height: 1.65;
@@ -2826,9 +2805,7 @@ svg {
   color: #e1e8e2;
 }
 .hero-dots {
-  position: absolute;
-  right: 0;
-  bottom: 60px;
+  position: static;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -2849,6 +2826,11 @@ svg {
   width: 28px;
   background: #fff;
 }
+.hero-presidential .hero-foot {
+  position: static;
+  margin: 0;
+  gap: 16px;
+}
 @media (max-width: 900px) {
   .hero-presidential {
     height: auto;
@@ -2862,8 +2844,14 @@ svg {
     background: linear-gradient(0deg, #13261b 0%, #13261b 48%, transparent 76%);
   }
   .hero-presidential .wrap {
+    min-height: 0;
     padding-top: 15px;
     padding-bottom: 30px;
+    grid-template-rows: auto auto auto;
+    row-gap: 20px;
+  }
+  .hero-main {
+    width: 100%;
   }
   .hero-presidential h1 {
     margin-top: 18px;
@@ -2873,18 +2861,13 @@ svg {
     max-width: 500px;
   }
   .hero-photo-credit {
-    position: static;
-    width: auto;
-    margin-top: 28px;
+    max-width: 100%;
+    margin: 0;
     display: block;
   }
-  .hero-dots {
-    position: static;
-    margin-top: 15px;
-  }
-  .hero-presidential .hero-foot {
-    position: static;
-    margin-top: 28px;
+  .hero-slide-meta {
+    flex-wrap: wrap;
+    gap: 12px;
   }
 }
 @media (max-width: 600px) {
@@ -2898,15 +2881,14 @@ svg {
     background: linear-gradient(0deg, #13261b 0%, #13261b 56%, transparent 84%);
   }
   .hero-presidential h1 {
-    font-size: 37px;
+    font-size: clamp(32px, 9vw, 40px);
   }
 }
 
-.hero-controls { position: absolute; right: 0; bottom: 60px; display: flex; gap: 18px; align-items: center; }
+.hero-controls { position: static; display: flex; flex-shrink: 0; gap: 18px; align-items: center; }
 .hero-controls .hero-dots { position: static; margin: 0; }
 .hero-pause { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid #ffffff55; border-radius: 50%; color: #fff; background: transparent; }
 .hero-pause:focus-visible, .hero-dots button:focus-visible { outline: 2px solid #f49a57; outline-offset: 4px; }
-@media (max-width: 900px) { .hero-controls { position: static; margin-top: 16px; } }
 @media (prefers-reduced-motion: reduce) { .hero-slide { transition: none; } }
 
 .national-moments {
@@ -3713,6 +3695,19 @@ svg {
 .x50-card-inspection { display: block; width: 100%; min-height: 44px; margin: 0 0 12px; padding: 8px 10px; border-radius: 5px; background: #263d2c; color: #fff; font-size: .875rem; font-weight: 650; }
 .x50-card-inspection:hover { background: #354e3a; }
 .x50-hero-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 6px; color: #fff; font-weight: 650; text-decoration: underline; text-underline-offset: 4px; }
+/* Keep the audio, cart and menu controls within the header even at narrow widths. */
+@media (max-width: 1240px) {
+  .navlinks, .nav-actions > .btn { display: none; }
+  .mobile-menu { display: flex; }
+  .nav-actions { margin-left: auto; gap: 9px; }
+}
+@media (max-width: 600px) {
+  .header .nav { gap: 8px; }
+  .header .brand { width: clamp(112px, 42vw, 164px); }
+  .nav-actions { gap: 3px; }
+  .nav-actions .icon-button { min-width: 44px; min-height: 44px; padding: 7px; }
+  .hero-presidential .hero-actions { width: min(100%, 280px); }
+}
 .x50-inspection-stage { position: relative; }
 .x50-inspection-poster { position: absolute; top: 0; left: 0; }
 

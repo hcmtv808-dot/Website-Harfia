@@ -14,6 +14,10 @@ import { Music2, Pause, Play } from "lucide-react";
 type AudioCoordination = {
   stopJingleForVideo: () => void;
   registerVideoPause: (pause: () => void) => () => void;
+  toggleJingle: () => Promise<void>;
+  playing: boolean;
+  loading: boolean;
+  status: string;
 };
 
 const AudioContext = createContext<AudioCoordination | null>(null);
@@ -22,6 +26,22 @@ export function useHarfiaAudio() {
   const context = useContext(AudioContext);
   if (!context) throw new Error("Harfia audio provider is missing.");
   return context;
+}
+
+// A compact control in the navigation, never floating over page content.
+export function HarfiaJingleButton() {
+  const { toggleJingle, playing, loading, status } = useHarfiaAudio();
+  const label = playing || loading ? "Jeda jingle Harfia" : "Putar jingle Harfia";
+  return (
+    <div className="jingle-player">
+      <button type="button" className={playing ? "is-playing" : ""} onClick={toggleJingle}
+        aria-label={label} aria-pressed={playing} title={`${label} · ${status}`}>
+        <Music2 size={19} aria-hidden="true" />
+        {playing || loading ? <Pause size={12} aria-hidden="true" /> : <Play size={12} aria-hidden="true" />}
+      </button>
+      <small className="sr-only" role="status">{status}</small>
+    </div>
+  );
 }
 
 export default function HarfiaAudioProvider({ children, isHome }: { children: ReactNode; isHome: boolean }) {
@@ -187,7 +207,7 @@ export default function HarfiaAudioProvider({ children, isHome }: { children: Re
   }
 
   return (
-    <AudioContext.Provider value={{ stopJingleForVideo, registerVideoPause }}>
+    <AudioContext.Provider value={{ stopJingleForVideo, registerVideoPause, toggleJingle, playing, loading, status }}>
       {children}
       <audio
         ref={audioRef}
@@ -208,22 +228,6 @@ export default function HarfiaAudioProvider({ children, isHome }: { children: Re
           setStatus("Belum dapat diputar. Coba lagi.");
         }}
       />
-      <div className="jingle-player">
-        <button
-          type="button"
-          className={playing ? "is-playing" : ""}
-          onClick={toggleJingle}
-          aria-label={playing || loading ? "Jeda jingle Harfia" : "Putar jingle Harfia"}
-          aria-pressed={playing}
-        >
-          <span className="jingle-symbol"><Music2 size={20} aria-hidden="true" /></span>
-          <span className="jingle-label">
-            <strong>{loading ? "Memuat jingle…" : playing ? "Jeda jingle" : "Putar jingle"}</strong>
-            <small role="status">{status}</small>
-          </span>
-          {playing || loading ? <Pause size={19} aria-hidden="true" /> : <Play size={19} aria-hidden="true" />}
-        </button>
-      </div>
     </AudioContext.Provider>
   );
 }
